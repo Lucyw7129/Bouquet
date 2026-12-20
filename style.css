@@ -1,0 +1,108 @@
+body{
+    background-color: #94c2ed;
+    overflow: hidden;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Bouquet-Wrap img{
+display: block;
+position: absolute;
+  margin: auto;
+  width: 500px;
+  height: 550px;
+  left: 390px;
+  top: 80px;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.flower1 img{
+    position: relative;
+    display: block;
+    width: 100px;
+    bottom: -35px;
+    left: 525px;
+    z-index: 9;
+    width: 170px;
+    transform: scaleX(-1);
+}
+
+.flower2 img{
+    position: absolute;
+    display: block;
+    width: 200px;
+    bottom: 320px;
+    left: 450px;
+    rotate: 20deg;
+    z-index: 8;
+    width: 250px;
+}
+.flower3 img{
+     position: absolute;
+    display: block;
+    width: 200px;
+    bottom: 320px;
+    left: 400px;
+    rotate: 340deg;
+    z-index: 7;
+    width: 300px;
+}
+.flower4 img{
+     position: absolute;
+    display: block;
+    width: 200px;
+    bottom: 200px;
+    left: 400px;
+    rotate: 320deg;
+    z-index: 7;
+    width: 300px;
+    transform: scaleX(-1);
+}
+.flower5 img{
+    position: absolute;
+    display: block;
+    width: 200px;
+    bottom: 300px;
+    left: 620px;
+    rotate: 20deg;
+    z-index: 7;
+    width: 300px;
+    transform: scaleX(-1);
+}
+.flower6 img{
+    position: absolute;
+    display: block;
+    width: 200px;
+    bottom: 370px;
+    left: 520px;
+    rotate: 20deg;
+    z-index: 7;
+    width: 250px;
+    transform: scaleX(-1);
+}
+.flower7 img{
+  position: absolute;
+    display: block;
+    width: 200px;
+    bottom: 370px;
+    left: 670px;
+    rotate: 34deg;
+    z-index: 2;
+    width: 250px;
+}
+.flower8 img{
+  position: absolute;
+    display: block;
+    width: 200px;
+    bottom: 270px;
+    left: 570px;
+    rotate: 34deg;
+    z-index: 90;
+    width: 200px;
+}
+.left {
+    color: rgb(206, 75, 156);
+    font-weight: bolder;
+    font-size: x-large;
+    width: 500px;
+}
