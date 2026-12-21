@@ -106,3 +106,7 @@ position: absolute;
     font-size: x-large;
     width: 500px;
 }
+.flower6 a {
+    display: block;
+     cursor: pointer;
+}
